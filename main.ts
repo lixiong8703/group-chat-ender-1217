@@ -1,5 +1,8 @@
 // The One Reply That Ends Any Group-Chat Argument — make.fun entry. Writes $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
 // Zero dependencies, no network, deterministic.
+// Writer notes: twenty-five words or fewer, checked before writing,
+// because a ruling that rambles would never end the argument.
+// Two local runs must match byte for byte before submission.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { entry } from "./entry.ts";

@@ -6,5 +6,7 @@
 // Seventeen words, deadpan, and the silence afterwards is the joke.
 // Revision: "has to" makes the ruling feel legally binding in-family,
 // and court adjourned closes the thread like a gavel.
+// Final check: nobody is insulted, everybody is deterred,
+// and the first person to break silence becomes the punchline.
 // 108 characters, 17 words, plain English, no brands, no links.
 export const entry = "Official ruling: whoever sends the next message has to host Thanksgiving and do the dishes. Court adjourned.";
